@@ -9,6 +9,7 @@ Once signed in the button originally used to access to log in page is now replac
 
 
 # User Story 2
+On the main page, the users will be shown a list of currently popular products or, for logged-in users, products based on their past purchases and preferences. There will be a search bar that allows the user to search for the product that they want. Back on the home page, logged-in users will also have the option to go to their profile page, their shopping card, and for business accounts, an option to post a product for sale. The profile page will contain their information that they can edit and their past purchases. The shopping cart will show the products that are currently in the user's cart with the option to remove or modify the amount for each product, and a preview of the final checkout price.
 
 
 
