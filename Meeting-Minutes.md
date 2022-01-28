@@ -1,6 +1,6 @@
 # Sprint 1
 
-**## Team_G_Sprint1_1_16_01_2022**
+## **Team_G_Sprint1_1_16_01_2022**
 
 Meeting Subject: Introduction of team members and preliminary project discussion
 Meeting Location: Discord
@@ -44,7 +44,7 @@ Actions for next meeting:
 - Each team member to preactice Git and GitHub and gather questions (if any)
 - Each team member to reflect on the sprint 1 deliverables 
 
-**## Team_G_Sprint1_2_19_01_2022**
+## **Team_G_Sprint1_2_19_01_2022**
 
 Meeting Subject: Discussion of the roles for each member of the team and details about Git Hub
 Meeting Location: Discord
@@ -90,7 +90,7 @@ Actions for next meeting:
 - Each team member will add  nickname of his/her Git Hub
 
 
-**## Team_G_Sprint1_3_22_01_2022**
+## **Team_G_Sprint1_3_22_01_2022**
 
 Meeting Subject: Review on new information from lecture and restructure of roles/tasks
 Meeting Location: Discord
@@ -127,7 +127,7 @@ Actions:
 -Training and working on the front end (Saad, Daniel, Yason, Samy)
 -User stories to be done by Wednesday, January 26th
 
-**## Team_G_Sprint1_4_26_01_2022**
+## **Team_G_Sprint1_4_26_01_2022**
 
 Meeting Subject: Finalizing Sprint 1 deliverables and progressing on back/front end, UI
 Meeting Location: Discord
