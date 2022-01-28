@@ -9,6 +9,7 @@ Once signed in the button originally used to access to log in page is now replac
 
 
 # User Story 2
+## Core Feature : Shopping Cart
 The shopping cart will show the products that are currently in the user's cart with the option to remove or modify the amount for each product, and a preview of the final checkout price.
 
 
