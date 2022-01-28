@@ -1,2 +1,173 @@
 # Sprint 1
 
+**## Team_G_Sprint1_1_16_01_2022**
+
+Meeting Subject: Introduction of team members and preliminary project discussion
+Meeting Location: Discord
+Meeting Date: January 16th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+        Daniel Soldera (DS)
+        Yason Bedoshvili (YB)
+        Saad Khan (SK)
+        Cindy Khin (CK)
+        Yulia Kosharych (YK)
+        Mehdi Samy Refik (SR)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- Introduction of each team member including their name, program and year of studies 
+- Introduction to Git and GitHub given by SK
+- Strengths and topics of interest of each member pertinent to the project
+- Roles within the team for the project and for sprint 1
+- Breakdown of the project (approach and technology) and task distribution for sprint 1
+- Future time of the meetings
+- What has been completed so far for sprint 1 and next steps
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- SK will be the project manager and guide the team throughout
+- The preliminary roles are : ui (YK), front end (YB, DS, SR, SK), back end (CK, SK), database (AB)
+- YK will complete the first meeting minutes
+- There will be a software training given by SK during the next meeting on 19/01/2022 at 9:00
+- YK will attend Friday's office hours to inquire about sprint 2 deliverables
+
+Actions for next meeting:
+
+- Complete the meeting minutes
+- Each team member to preactice Git and GitHub and gather questions (if any)
+- Each team member to reflect on the sprint 1 deliverables 
+
+**## Team_G_Sprint1_2_19_01_2022**
+
+Meeting Subject: Discussion of the roles for each member of the team and details about Git Hub
+Meeting Location: Discord
+Meeting Date: January 19th, 2022
+Team: G
+Minutes Facilitator: Yason Bedoshvili
+Meeting Participants:  
+
+        Daniel Soldera (DS)
+        Yason Bedoshvili (YB)
+        Saad Khan (SK)
+        Cindy Khin (CK)
+        Yulia Kosharych (YK)
+        Mehdi Samy Refik (SR)
+        Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- Clarifications about Readme file such as writing Git Hub names
+- Creation of the new brenches for each member to avoid any confusion in the main
+- Appointing roles for each member in programming part of the project
+- Discussion schedule for the future meetings
+- Scheduling appointment with TA
+- Crash course by SD about React JS
+
+Conclusions:
+
+The following conslusions were ,ade following the discussion
+
+- React JS will be used for Front-End
+- Node.js will be used for Back-End
+- The roles are appointed : ui (YK), front end (YB, DS, SR, SK), back end (CK, SK), database (AB, SK)
+- YB will complete the second meeting minutes
+- All members will use Prettier(code formatter) for the codding
+- All members will attend TA's office hours on Friday
+
+Actions for next meeting:
+
+- Complete the meeting minutes
+- Each team member will create his/her own new brench
+- Each team member will add  nickname of his/her Git Hub
+
+
+**## Team_G_Sprint1_3_22_01_2022**
+
+Meeting Subject: Review on new information from lecture and restructure of roles/tasks
+Meeting Location: Discord
+Meeting Date: January 21st, 2022
+Team: G
+Minutes Facilitator: Mehdi Samy Refik
+Meeting Participants:
+
+	Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Cindy Khin (CK)
+    Yulia Kosharych (YK)
+    Mehdi Samy Refik (SR)
+	Abdelraouf Boumedal (AB)
+
+Discussion:
+
+-Review on what was said during the lecture (grading scheme, modifying task delegation, structure organization)
+-Delegation of team members for demo presentations (in case presentations need to be done)
+-Restructure of tasks and discussion on how to organize the files
+-Standardization of branch names
+-Separating customers and businesses for the website
+-Testing on the website (customer tests)
+
+Tutorial:
+
+-It is unknown for now if there is a presentation at the end of each sprint
+-It counts as contribution if someone works on the logs (wiki for user stories and meeting minutes) since there might be a feature on GitHub to show the logs
+-It is not possible for now to receive the instructions for upcoming sprints, as Sritha or the teacher are the ones possibly in charge of posting them
+
+Actions:
+
+-Training and working on the front end (Saad, Daniel, Yason, Samy)
+-User stories to be done by Wednesday, January 26th
+
+**## Team_G_Sprint1_4_26_01_2022**
+
+Meeting Subject: Finalizing Sprint 1 deliverables and progressing on back/front end, UI
+Meeting Location: Discord
+Meeting Date: January 26th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+        Daniel Soldera (DS)
+        Yason Bedoshvili (YB)
+        Saad Khan (SK)
+        Cindy Khin (CK)
+        Yulia Kosharych (YK)
+        Mehdi Samy Refik (SR)
+        Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- The progress on user stories 
+- The progress and issues from the front end team, SK to help resolve
+- Presentation of preliminary UI
+- Finalizing the roles and task distribution
+- Discussion on potential changes to team meetings due to return to in person classes
+- Submission of Sprint 1
+- Milestones for Sprint 2
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- SK will be holding a tutorial session for back end team next week
+- SR to create a word document for sprint 1 and submit it before Sunday
+- YK will continue working on the UI
+- CK, DS and AB to finalize work on user stories
+- Some team members will attend Friday's office hours to clarify certain questions
+
+Actions for next meeting:
+
+- SR to create a word document for sprint 1
+- Each team member to practice the tasks assigned to them by SK
+- AB and CK to upload user stories
