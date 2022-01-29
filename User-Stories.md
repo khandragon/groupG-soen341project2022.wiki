@@ -12,7 +12,7 @@ The shopping cart will show the products that are currently in the user's cart w
 
 # User Story 3
 ## Core Feature : Admin Privileges System
-Administrators of the website have more permissions and more access than regular users. By logging in with the correct credentials, an end user may access the administrative page.
+Administrators of the website have more permissions and more access than regular users. By logging in with the correct credentials, an end user may access the administrative page. There, they would be able to see the list of users with their information as well as their transaction history. An administrator also has access to the complaints page, where customers can voice their opinions on certain matters or situations. The admin could respond or ignore these complaints. Logging out of the admin session takes the end user back to the main page of the website.
 
 
 
