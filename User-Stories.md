@@ -17,3 +17,9 @@ The shopping cart will show the products that are currently in the user's cart w
 # User Story 3
 ## Core Feature : Admin Privileges System
 Administrators of the website have more permissions and more access than regular users. By logging in with the correct credentials, an end user may access the administrative page.
+
+
+
+# User Story 4
+## Core Feature : Payment System
+The checkout displays the list of items in the cart. The payment system requires information from the user's profile such as full name, shipping address, email address and billing information (debit or credit). At checkout, these fields will be autofilled with the information from the user's profile. The users will have the option to modify the fields if wanted. The final checkout price is displayed for users to see along with some information about customer services. After fulfilling the transaction, the bill along with additional customer service information (eg. shipment information) is sent by email to the user.
