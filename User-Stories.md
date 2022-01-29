@@ -9,9 +9,11 @@ Once signed in the button originally used to access to log in page is now replac
 
 
 # User Story 2
-## Core Feature : Shopping Cart
+## Core Feature : Shopping Cart System
 The shopping cart will show the products that are currently in the user's cart with the option to remove or modify the amount for each product, and a preview of the final checkout price.
 
 
 
 # User Story 3
+## Core Feature : Admin Privileges System
+Administrators of the website have more permissions and more access than regular users. By logging in with the correct credentials, an end user may access the administrative page.
