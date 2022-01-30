@@ -1,7 +1,6 @@
 # User Story 1
 ## Core Feature : Profile System
-When the user wants to create a new profile, the site asks if this is a ‘personal’ or ‘business’ account. The user is then taken to a new page and fills in their full name, location information and payment information. For ‘business’, all the previous information is required, as well as seller location.
-Once either form is completed, the user is registered and given a confirmation message, but 'business' accounts require additional confirmation to be verified. With their profile, the user skips needing to input any address or financial information when buying or selling a product through the site. The profile also has a Wishlist feature, meaning any product could be added to or removed from the list and the user is notified through email when one or more items on the list go on sale, are no longer out of stock, or are removed from the site. 
+When the user wants to create a new profile, the site asks if this is a ‘personal’ or ‘business’ account. The user is then taken to a new page and fills in their full name, location information and payment information. For ‘business’, all the previous information is required, as well as seller location and a bank account to deposit sales revenue. Once either form is completed, the user is registered and given a confirmation message. With their profile, the user skips needing to input any address or financial information when buying or selling a product through the site.
 
 
 
