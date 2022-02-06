@@ -172,6 +172,9 @@ Actions for next meeting:
 - Each team member to practice the tasks assigned to them by SK
 - AB and CK to upload user stories
 
+
+# Sprint 2
+
 ## **Team_G_Sprint2_1_04_02_2022**
 
 Meeting Subject: Technical questions, progress on UI
