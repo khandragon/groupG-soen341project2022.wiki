@@ -30,7 +30,7 @@ The following points were discussed during this meeting
 
 Conclusions:
 
-The following conslusions were made following the discussion
+The following conclusions were made following the discussion
 
 - SK will be the project manager and guide the team throughout
 - The preliminary roles are : ui (YK), front end (YB, DS, SR, SK), back end (CK, SK), database (AB)
@@ -41,7 +41,7 @@ The following conslusions were made following the discussion
 Actions for next meeting:
 
 - Complete the meeting minutes
-- Each team member to preactice Git and GitHub and gather questions (if any)
+- Each team member to practice Git and GitHub and gather questions (if any)
 - Each team member to reflect on the sprint 1 deliverables 
 
 ## **Team_G_Sprint1_2_19_01_2022**
@@ -66,7 +66,7 @@ Discussions:
 The following points were discussed during this meeting
 
 - Clarifications about Readme file such as writing Git Hub names
-- Creation of the new brenches for each member to avoid any confusion in the main
+- Creation of the new brunches for each member to avoid any confusion in the main
 - Appointing roles for each member in programming part of the project
 - Discussion schedule for the future meetings
 - Scheduling appointment with TA
@@ -74,7 +74,7 @@ The following points were discussed during this meeting
 
 Conclusions:
 
-The following conslusions were ,ade following the discussion
+The following conclusions were made following the discussion
 
 - React JS will be used for Front-End
 - Node.js will be used for Back-End
@@ -86,7 +86,7 @@ The following conslusions were ,ade following the discussion
 Actions for next meeting:
 
 - Complete the meeting minutes
-- Each team member will create his/her own new brench
+- Each team member will create his/her own new brunch
 - Each team member will add  nickname of his/her Git Hub
 
 
@@ -158,7 +158,7 @@ The following points were discussed during this meeting
 
 Conclusions:
 
-The following conslusions were made following the discussion
+The following conclusions were made following the discussion
 
 - SK will be holding a tutorial session for back end team next week
 - SR to create a word document for sprint 1 and submit it before Sunday
@@ -171,3 +171,39 @@ Actions for next meeting:
 - SR to create a word document for sprint 1
 - Each team member to practice the tasks assigned to them by SK
 - AB and CK to upload user stories
+
+## **Team_G_Sprint2_1_04_02_2022**
+
+Meeting Subject: Technical questions, progress on UI
+Meeting Location: Discord
+Meeting Date: February 4th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+        Daniel Soldera (DS)
+        Yason Bedoshvili (YB)
+        Saad Khan (SK)
+        Cindy Khin (CK)
+        Yulia Kosharych (YK)
+        Mehdi Samy Refik (SR)
+        Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- Presentation of progress on UI
+- Discussion on changes to team meetings due to return to in person classes
+- Feedback about sprint 1
+
+Conclusions:
+
+The following conclusions were made following the discussion
+
+- YK will continue working on the UI
+- Team will hold a meeting on Sunday the 6th in order to discuss when the new meeting should take place
+
+Actions for next meeting:
+
+- Everyone is to read sprint 2 instructions
