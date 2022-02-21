@@ -254,3 +254,152 @@ The following conslusions were made following the discussion
 Actions for next meeting:
 
 - Each team member to continue torking on the tasks assigned to them by SK
+
+## **Team_G_Sprint2_3_09_02_2022**
+
+Meeting Subject: Sprint 2
+Meeting Location: In-person at Concordia
+Meeting Date: February 9th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+        Daniel Soldera (DS)
+        Yason Bedoshvili (YB)
+        Saad Khan (SK)
+        Yulia Kosharych (YK)
+        Mehdi Samy Refik (SR)
+        Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- Milestones for Sprint 2 and core features to be developed in sprint 2
+- DS and YK wrote User Stories for Browsing and Profile Creation features
+- Division of tasks for sprint 2
+- SK did a roundtable to assist team members with any issues they were having with their tasks
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- SK will continue to assist the team with their tasks
+- Backend, frontend and database teams will continue to work on sprint 2 as follows:
+- 1. Get data for Database (CK + AB)
+- 2. Create Profile Page (YB)
+- 3. Create Book Page (DS)
+- 4. Create Inventory Page (SR)
+- 4. Create Header Bar	(SK)
+- 5. Finish Database Book Table	(CK)
+- 6. Finish Database Profile and Login Tables (AB)
+- 7. Continue working on UI (YK)
+
+Actions for next meeting:
+
+- Each team member to continue working on the tasks assigned to them by SK
+
+## **Team_G_Sprint2_4_13_02_2022**
+
+Meeting Subject: Sprint 2
+Meeting Location: Discord
+Meeting Date: February 13th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+        Daniel Soldera (DS)
+        Yason Bedoshvili (YB)
+        Saad Khan (SK)
+        Cindy Khin (CK)
+        Yulia Kosharych (YK)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- SK did a roundtable to assist team members with any issues they were having with their tasks
+- The team checked up if everyone was still on time with their tasks
+- Sprint 1 grading
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- SK will continue to assist the team with their tasks
+- Backend, frontend and database teams will continue to work on sprint 2 as determined before
+
+Actions for next meeting:
+
+- Each team member to continue working on the tasks assigned to them by SK
+
+## **Team_G_Sprint2_5_16_02_2022**
+
+Meeting Subject: Sprint 2
+Meeting Location: In-person at Concordia
+Meeting Date: February 16th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+        Daniel Soldera (DS)
+        Saad Khan (SK)
+        Yulia Kosharych (YK)
+        Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- SK did a roundtable to assist team members with any issues they were having with their tasks
+- Everyone present worked on their respective tasks 
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- Backend, frontend and database teams will continue to work on sprint 2 as determined before
+- YK to work on acceptance tests and to manage the administrative side of the project
+
+Actions for next meeting:
+
+- Each team member to continue working on the tasks assigned to them by SK
+- Everyone to be present in the tutorial on Friday the 18th to discuss sprint 1 grading
+
+## **Team_G_Sprint2_6_18_02_2022**
+
+Meeting Subject: Sprint 2
+Meeting Location: In-person at Concordia
+Meeting Date: February 18th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Cindy Khin (CK)
+    Yulia Kosharych (YK)
+    Mehdi Samy Refik (SR)
+    Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- SK did a roundtable to assist team members with any issues they were having with their tasks
+- Sprint 1 feedback from TA
+- Task distribution
+- Github Repo
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- Following the TA's feedback, tasks need to be reviewed
+- Acceptance tests need to be reviewed in order to show the unsuccessful version too
+
+Actions for next meeting:
+
+- SK to review the tasks and their distribution, YK to document on GitHub
+- Each team member to continue working on the tasks assigned to them by SK
