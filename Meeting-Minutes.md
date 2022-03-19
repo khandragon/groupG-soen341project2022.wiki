@@ -403,3 +403,112 @@ Actions for next meeting:
 
 - SK to review the tasks and their distribution, YK to document on GitHub
 - Each team member to continue working on the tasks assigned to them by SK
+
+# Sprint 3
+
+## **Team_G_Sprint3_8_13_03_2022**
+
+Meeting Subject: Sprint 3
+Meeting Location: Discord
+Meeting Date: March 13th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Cindy Khin (CK)
+    Yulia Kosharych (YK)
+    Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- Deliverables for Sprint 3
+- Review of task distribution
+- Comments from Sprint 2
+- SK did a roundtable to assist team members with any issues they were having with their tasks
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- Workflow to continue as usual
+- More review of deliverables will be done by different team members before submission
+- There will be a meeting on Wednesday after the lecture
+
+Actions for next meeting:
+
+- Everyone is to work on the tasks assigned by SK as usual
+
+## **Team_G_Sprint3_9_16_03_2022**
+
+Meeting Subject: Sprint 3
+Meeting Location: Concordia 
+Meeting Date: March 16th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Yulia Kosharych (YK)
+    Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- Deliverables for Sprint 3
+- Review of task distribution
+- Present team memebers worked on their tasks simultaneously 
+- SK did a roundtable to assist team members with any issues they were having with their tasks
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- Workflow to continue as usual
+- The team will attend Friday's tutorial to clarify some questions regarding sprint 3 and grading from sprint 2
+- There will be a meeting on Sunday at noon before the sprint submission
+
+Actions for next meeting:
+
+- Everyone is to work on the tasks assigned by SK as usual
+
+## **Team_G_Sprint3_10_18_03_2022**
+
+Meeting Subject: Sprint 3
+Meeting Location: Tutorial 
+Meeting Date: March 18th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Abdelraouf Boumedal (AB)
+    Cindy Khin (CK)
+    Mehdi Samy Refik (SR)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- Follwo up on sprint 3 progression
+- SK did a roundtable to assist team members with any issues they were having with their tasks
+
+Conclusions:
+
+The following conslusions were made following the discussion
+
+- Workflow to continue as usual
+- There will be a meeting on Sunday at noon before the sprint submission
+
+Actions for next meeting:
+
+- Everyone is to work on the tasks assigned by SK as usual
