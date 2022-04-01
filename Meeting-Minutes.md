@@ -586,7 +586,7 @@ Actions for next meeting:
 - Read sprint 4 instructions once they are posted
 - Go over your tasks from sprint 3 and understand what needs to be improved for sprint 4
 
-## **Team_G_Sprint4_12_23_03_2022**
+## **Team_G_Sprint4_13_23_03_2022**
 
 Meeting Subject: Sprint 4
 Meeting Location: Discord
@@ -624,7 +624,7 @@ Actions for next meeting:
 - Those who have assigned tasks are to continue working on them
 - SK to update task list and YK to incorporate it in GitHub along with user stories for this sprint
 
-## **Team_G_Sprint4_12_23_03_2022**
+## **Team_G_Sprint4_14_30_03_2022**
 
 Meeting Subject: Sprint 4
 Meeting Location: Concordia Library
