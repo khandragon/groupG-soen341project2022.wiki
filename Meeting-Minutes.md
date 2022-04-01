@@ -586,7 +586,7 @@ Actions for next meeting:
 - Read sprint 4 instructions once they are posted
 - Go over your tasks from sprint 3 and understand what needs to be improved for sprint 4
 
-## **Team_G_Sprint4_13_23_03_2022**
+## **Team_G_Sprint4_13_27_03_2022**
 
 Meeting Subject: Sprint 4
 Meeting Location: Discord
