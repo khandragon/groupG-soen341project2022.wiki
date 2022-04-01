@@ -546,3 +546,119 @@ The following conslusions were made following the discussion
 Actions for next meeting:
 
 - Read sprint 4 instructions once they are posted
+
+# Sprint 4
+
+## **Team_G_Sprint4_12_23_03_2022**
+
+Meeting Subject: Sprint 4
+Meeting Location: Concordia
+Meeting Date: March 23rd, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Yulia Kosharych (YK)
+    Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- Sprint 3 comments that were provided by the TA
+- SK did a roundtable with those present to discuss the potential individual improvements 
+- What needs to be done for sprint 4
+- Organizational improvements
+
+Conclusions:
+
+The following conclusions were made following the discussion
+
+- All team members have to respect the deadline that the team established to compete individual tasks
+- All team members to review their mistakes from sprint 3 and make improvements to those
+- There will be a meeting on Sunday the 27th at 8pm
+
+Actions for next meeting:
+
+- Read sprint 4 instructions once they are posted
+- Go over your tasks from sprint 3 and understand what needs to be improved for sprint 4
+
+## **Team_G_Sprint4_12_23_03_2022**
+
+Meeting Subject: Sprint 4
+Meeting Location: Discord
+Meeting Date: March 27th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Cindy Khin (CK)
+    Yulia Kosharych (YK)
+    Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- SK did a roundtable with those present to assist with any questions that the team had
+- What needs to be done for sprint 4
+
+Conclusions:
+
+The following conclusions were made following the discussion
+
+- All team members have to respect the deadline that the team established to compete individual tasks
+- Task list needs to be updated
+- User stories need to be written for this sprint
+- Admin privilege is a core feature and has to be done as a priority
+- There will be a meeting on Wednesday the 30th at 10:30am
+
+Actions for next meeting:
+
+- Those who have assigned tasks are to continue working on them
+- SK to update task list and YK to incorporate it in GitHub along with user stories for this sprint
+
+## **Team_G_Sprint4_12_23_03_2022**
+
+Meeting Subject: Sprint 4
+Meeting Location: Concordia Library
+Meeting Date: March 30th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Cindy Khin (CK)
+    Yulia Kosharych (YK)
+    Abdelraouf Boumedal (AB)
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- SK did a roundtable with those present to assist with any questions that the team had
+- Task distribution for sprint 4
+- Group and individual reports
+- Deadlines to respect
+
+Conclusions:
+
+The following conclusions were made following the discussion
+
+- The deadline for everyone to finish their individual tasks except SK is April 7th
+- After April 7th, everyone except SK will be working on the two reports
+- The deadline to finish group report is April 13th
+- There will be a meeting on Sunday the 3rd of April
+
+Actions for next meeting:
+
+- Everyone to continue working on their respective tasks
+- Some team members to attend the last tutorial to clarify some questions regarding sprint 4 and final submission
