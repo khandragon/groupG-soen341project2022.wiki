@@ -662,3 +662,41 @@ Actions for next meeting:
 
 - Everyone to continue working on their respective tasks
 - Some team members to attend the last tutorial to clarify some questions regarding sprint 4 and final submission
+
+## **Team_G_Sprint4_15_03_04_2022**
+
+Meeting Subject: Sprint 4
+Meeting Location: Discord
+Meeting Date: April 3rd, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Cindy Khin (CK)
+    Yulia Kosharych (YK)
+    Abdelraouf Boumedal (AB)
+    Mehdi Samy Refik (SR)
+
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- SK did a roundtable with those present to assist with any questions that the team had regarding their tasks
+- YK shared the comments from TA regarding sprint 4 deliverables
+
+Conclusions:
+
+The following conclusions were made following the discussion
+
+- Everyone to finish their tasks by Thursday, April 7th (except SK)
+- Everyone to notify YK when the issue can be closed 
+- SK will hold individual meetings with the team over the net week
+- Wednesday meeting will be a chat on Discord
+
+Actions for next meeting:
+
+- Everyone to continue working on their respective tasks
