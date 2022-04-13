@@ -701,7 +701,7 @@ Actions for next meeting:
 
 - Everyone to continue working on their respective tasks
 
-## **Team_G_Sprint4_15_03_04_2022**
+## **Team_G_Sprint4_16_08_04_2022**
 
 Meeting Subject: Sprint 4
 Meeting Location: Concordia
@@ -724,17 +724,58 @@ Discussions:
 The following points were discussed during this meeting
 
 - SK did a roundtable with those present to assist with any questions that the team had regarding their tasks
-- YK shared the comments from TA regarding sprint 4 deliverables
+- SK and YK tested the acceptance tests
+- SK helped everyone with their tasks
+- Sprint 4 deliverables
+- Presentation slides distribution
 
 Conclusions:
 
 The following conclusions were made following the discussion
 
-- Everyone to finish their tasks by Thursday, April 7th (except SK)
-- Everyone to notify YK when the issue can be closed 
-- SK will hold individual meetings with the team over the net week
-- Wednesday meeting will be a chat on Discord
+- Everyone to finish presentation slides by Tuesday morning
+- There will be a meeting on Tuesday night
+- SR and AB to finish their tasks by Sunday
+- SK to finish his tasks by Tuesday night
 
 Actions for next meeting:
 
-- Everyone to continue working on their respective tasks
+- Everyone to continue working on their respective tasks (presentation and testing)
+
+## **Team_G_Sprint4_17_12_04_2022**
+
+Meeting Subject: Sprint 4
+Meeting Location: Discord
+Meeting Date: April 12th, 2022
+Team: G
+Minutes Facilitator: Yulia Kosharych
+Meeting Participants:  
+
+    Daniel Soldera (DS)
+    Yason Bedoshvili (YB)
+    Saad Khan (SK)
+    Cindy Khin (CK)
+    Yulia Kosharych (YK)
+    Abdelraouf Boumedal (AB)
+    Mehdi Samy Refik (SR)
+
+
+Discussions:
+
+The following points were discussed during this meeting
+
+- SK and YK tested the acceptance tests
+- Presentation details
+- Sprint 4 deliverables
+
+Conclusions:
+
+The following conclusions were made following the discussion
+
+- YK, SK and AB will be presenting the project 
+- Everyone on the team to be present during the demo
+- Deadline for group report in Friday 
+
+Actions for next meeting:
+
+- Everyone to finish writing their part of the report
