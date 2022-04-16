@@ -1,10 +1,10 @@
-# Universal Block Diagram
+# Universal Block Diagram, Figure 1
 ![image](https://user-images.githubusercontent.com/61292159/163660692-8d981599-0686-479c-ac85-becaa239ac95.png)
 
-# Log In System Architecture
+# Log In System Architecture, Figure 2
 ![image](https://user-images.githubusercontent.com/61292159/163660750-6c7a7f84-59d9-4f14-88d9-0a20c76f1d2d.png)
 
-# Products System Architecture
+# Products System Architecture, Figure 3
 ![image](https://user-images.githubusercontent.com/61292159/163661137-14baa2c9-8e3c-42c9-b3ce-a2ab6085eb94.png)
 
 # Frontend Package Diagram 
