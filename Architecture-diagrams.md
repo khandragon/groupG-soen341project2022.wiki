@@ -8,9 +8,10 @@
 ![image](https://user-images.githubusercontent.com/61292159/163661137-14baa2c9-8e3c-42c9-b3ce-a2ab6085eb94.png)
 
 # Frontend Package Diagram 
-![SOEN-341 Package Diagram](https://user-images.githubusercontent.com/61292159/163661156-266f1f27-eab0-40c6-876e-ac7692ae5d6c.png)
+![SOEN-341 Package Diagram](https://user-images.githubusercontent.com/61292159/163661340-ea631b06-ba1d-4cea-9426-51665dbee851.png)
 
 # backend class diagrams
-![SOEN-341 Login Class Diagram](https://user-images.githubusercontent.com/61292159/163661175-0930f17f-f197-4d5d-a1c1-8e55cd9cf79c.png)
+![SOEN-341 Login Class Diagram](https://user-images.githubusercontent.com/61292159/163661338-7d50ae6b-1f71-4165-9301-027efbb7a31a.jpeg)
+
 
 
