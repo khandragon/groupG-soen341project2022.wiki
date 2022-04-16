@@ -5,7 +5,8 @@
 ![image](https://user-images.githubusercontent.com/61292159/163660750-6c7a7f84-59d9-4f14-88d9-0a20c76f1d2d.png)
 
 # Products System Architecture, Figure 3
-![image](https://user-images.githubusercontent.com/61292159/163661137-14baa2c9-8e3c-42c9-b3ce-a2ab6085eb94.png)
+![Front Structure](https://user-images.githubusercontent.com/61292159/163689737-df5193f6-24cb-43e5-8f4a-aeebd8ff1401.png)
+
 
 # Frontend Package Diagram, Figure 4
 ![SOEN-341 Package Diagram](https://user-images.githubusercontent.com/61292159/163661340-ea631b06-ba1d-4cea-9426-51665dbee851.png)
