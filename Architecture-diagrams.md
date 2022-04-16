@@ -5,7 +5,7 @@
 ![image](https://user-images.githubusercontent.com/61292159/163660750-6c7a7f84-59d9-4f14-88d9-0a20c76f1d2d.png)
 
 # Products System Architecture, Figure 3
-![Front Structure](https://user-images.githubusercontent.com/61292159/163689737-df5193f6-24cb-43e5-8f4a-aeebd8ff1401.png)
+![163660692-8d981599-0686-479c-ac85-becaa239ac95](https://user-images.githubusercontent.com/78221579/163689807-cbbbe437-5668-478a-a210-7568bdbbe54e.png)
 
 
 # Frontend Package Diagram, Figure 4
