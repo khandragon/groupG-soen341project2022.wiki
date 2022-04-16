@@ -7,10 +7,10 @@
 # Products System Architecture, Figure 3
 ![image](https://user-images.githubusercontent.com/61292159/163661137-14baa2c9-8e3c-42c9-b3ce-a2ab6085eb94.png)
 
-# Frontend Package Diagram 
+# Frontend Package Diagram, Figure 4
 ![SOEN-341 Package Diagram](https://user-images.githubusercontent.com/61292159/163661340-ea631b06-ba1d-4cea-9426-51665dbee851.png)
 
-# backend class diagrams
+# backend class diagrams, Figure 5
 ![SOEN-341 Login Class Diagram](https://user-images.githubusercontent.com/61292159/163661338-7d50ae6b-1f71-4165-9301-027efbb7a31a.jpeg)
 
 
